@@ -1,6 +1,6 @@
 # European Pharmaceutical Commercial & Gross-to-Net (GTN) Analytics
 
-[dashboard_preview.png]
+<img width="1301" height="730" alt="dashboard_preview" src="https://github.com/user-attachments/assets/75810730-3f96-44e8-8bbe-88d674cbd46f" />
 
 ## Project Overview
 An end-to-end **MySQL** and **Power BI** commercial analytics solution modeling pharmaceutical sales, pricing, rebate leakage, and therapeutic seasonality across **8 European markets (2024–2025)**.
