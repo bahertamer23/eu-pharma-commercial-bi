@@ -1,0 +1,9 @@
+country_code,country_name,eu_region,currency,pharma_vat_pct,reimbursement_system,annual_market_target_eur
+DE,Germany,Western Europe,EUR,19,Statutory Health Insurance (GKV),290000
+FR,France,Western Europe,EUR,2.1,Sécurité Sociale Reimbursement,285000
+IT,Italy,Southern Europe,EUR,10,Servizio Sanitario Nazionale (SSN),260000
+ES,Spain,Southern Europe,EUR,4,Sistema Nacional de Salud (SNS),270000
+NL,Netherlands,Western Europe,EUR,9,Dutch Preferential Pricing Policy,275000
+PL,Poland,Central & Eastern Europe,EUR,8,NFZ Reimbursement List,250000
+SE,Sweden,Nordics,EUR,0,TLV High-Cost Protection,235000
+BE,Belgium,Western Europe,EUR,6,INAMI / RIZIV Reference System,225000

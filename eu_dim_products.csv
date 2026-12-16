@@ -1,0 +1,21 @@
+product_id,product_name,active_ingredient,therapeutic_area,dispensing_category,brand_vs_generic,pack_size,manufacturing_cost_eur,ex_factory_price_eur,launch_year
+PRD-1001,CardioVas 10mg,Amlodipine,Cardiovascular,Rx (Prescription),Brand,Tablet 30x,3.2,11.5,2019
+PRD-1002,CardioVas Duo,Amlodipine + Valsartan,Cardiovascular,Rx (Prescription),Brand,Tablet 30x,4.8,18.4,2021
+PRD-1003,AtorvaHexal 20mg,Atorvastatin,Cardiovascular,Rx (Prescription),Generic,Tablet 60x,2.1,8.9,2018
+PRD-1004,GlucoMet XR 500,Metformin HCl,Diabetes & Metabolism,Rx (Prescription),Generic,Tablet 60x,1.75,6.8,2017
+PRD-1005,JanuGliptin 100mg,Sitagliptin,Diabetes & Metabolism,Rx (Prescription),Brand,Tablet 28x,8.4,29.5,2022
+PRD-1006,InsuCare Pen,Insulin Glargine,Diabetes & Metabolism,Rx (Prescription),Biosimilar,Pre-filled Pen 5x,18.5,54.0,2021
+PRD-1007,AmoxiClav Forte 1g,Amoxicillin + Clavulanic Acid,Anti-Infectives,Rx (Prescription),Generic,Tablet 14x,2.6,10.2,2016
+PRD-1008,AzithroSandoz 500,Azithromycin,Anti-Infectives,Rx (Prescription),Generic,Capsule 6x,2.0,8.4,2018
+PRD-1009,Pantozol Control 40mg,Pantoprazole,Gastroenterology,OTC (Over-the-Counter),Brand,Tablet 28x,2.3,9.6,2019
+PRD-1010,EsomepraCare 20mg,Esomeprazole,Gastroenterology,OTC (Over-the-Counter),Generic,Capsule 14x,1.6,7.1,2020
+PRD-1011,SymbiAir Inhaler,Budesonide + Formoterol,Respiratory,Rx (Prescription),Brand,Inhaler 120 Doses,11.2,36.8,2020
+PRD-1012,CetiAllergy 10mg,Cetirizine,Respiratory,OTC (Over-the-Counter),Generic,Tablet 30x,1.1,5.4,2018
+PRD-1013,LyricaNeuro 75mg,Pregabalin,CNS & Neurology,Rx (Prescription),Brand,Capsule 56x,5.1,21.0,2019
+PRD-1014,SertraLine Stada 50mg,Sertraline,CNS & Neurology,Rx (Prescription),Generic,Tablet 30x,2.4,9.8,2019
+PRD-1015,IbuDolor Acute 400mg,Ibuprofen,Pain & Inflammation,OTC (Over-the-Counter),Generic,Tablet 50x,1.35,6.2,2017
+PRD-1016,Voltaren Emulgel Forte,Diclofenac Diethylamine,Pain & Inflammation,OTC (Over-the-Counter),Brand,Gel Tube 100g,3.1,13.9,2018
+PRD-1017,ParaFast 1000mg,Paracetamol,Pain & Inflammation,OTC (Over-the-Counter),Generic,Tablet 20x,0.9,3.8,2016
+PRD-1018,DermaCort Cream,Hydrocortisone 1%,Dermatology,OTC (Over-the-Counter),Generic,Cream 30g,1.5,6.5,2019
+PRD-1019,ImmunoBio Adali 40mg,Adalimumab,Immunology & Specialty,Rx (Prescription),Biosimilar,Syringe 2x,115.0,320.0,2023
+PRD-1020,VitaD3 Immuno 2000IU,Cholecalciferol (Vitamin D3),Vitamins & Supplements,OTC (Over-the-Counter),Brand,Softgel 60x,1.8,8.5,2020

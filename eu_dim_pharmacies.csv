@@ -1,0 +1,85 @@
+pharmacy_id,pharmacy_name,channel_type,country_code,city,pharmacy_size_tier
+PHM-2001,DocMorris Pharmacy Berlin #1,Retail Chain Pharmacy,DE,Berlin,Large
+PHM-2002,EuroMed Direct Online Hub - Berlin,Online / E-Pharmacy,DE,Berlin,Large
+PHM-2003,Munich University Clinical Pharmacy,Hospital Pharmacy,DE,Munich,Large
+PHM-2004,St. Lucas Apotheke Munich #2,Independent Community Pharmacy,DE,Munich,Medium
+PHM-2005,Boots EU Pharmacy Munich #3,Retail Chain Pharmacy,DE,Munich,Large
+PHM-2006,Dr.Max Pharmacy Hamburg #1,Retail Chain Pharmacy,DE,Hamburg,Large
+PHM-2007,DocMorris Pharmacy Hamburg #2,Retail Chain Pharmacy,DE,Hamburg,Large
+PHM-2008,Frankfurt University Clinical Pharmacy,Hospital Pharmacy,DE,Frankfurt,Large
+PHM-2009,St. Lucas Apotheke Frankfurt #2,Independent Community Pharmacy,DE,Frankfurt,Small
+PHM-2010,Cologne University Clinical Pharmacy,Hospital Pharmacy,DE,Cologne,Large
+PHM-2011,DocMorris Pharmacy Cologne #2,Retail Chain Pharmacy,DE,Cologne,Large
+PHM-2012,EuroMed Direct Online Hub - Paris,Online / E-Pharmacy,FR,Paris,Large
+PHM-2013,Paris University Clinical Pharmacy,Hospital Pharmacy,FR,Paris,Large
+PHM-2014,Boots EU Pharmacy Lyon #1,Retail Chain Pharmacy,FR,Lyon,Large
+PHM-2015,Apotek Hjärtat Pharmacy Lyon #2,Retail Chain Pharmacy,FR,Lyon,Large
+PHM-2016,Apotek Hjärtat Pharmacy Marseille #1,Retail Chain Pharmacy,FR,Marseille,Large
+PHM-2017,Boots EU Pharmacy Marseille #2,Retail Chain Pharmacy,FR,Marseille,Large
+PHM-2018,St. Lucas Apotheke Toulouse #1,Independent Community Pharmacy,FR,Toulouse,Medium
+PHM-2019,St. Lucas Apotheke Toulouse #2,Independent Community Pharmacy,FR,Toulouse,Small
+PHM-2020,Apotek Hjärtat Pharmacy Toulouse #3,Retail Chain Pharmacy,FR,Toulouse,Large
+PHM-2021,St. Lucas Apotheke Nice #1,Independent Community Pharmacy,FR,Nice,Medium
+PHM-2022,Boots EU Pharmacy Nice #2,Retail Chain Pharmacy,FR,Nice,Large
+PHM-2023,Dr.Max Pharmacy Nice #3,Retail Chain Pharmacy,FR,Nice,Large
+PHM-2024,BENU Pharmacy Milan #1,Retail Chain Pharmacy,IT,Milan,Large
+PHM-2025,St. Lucas Apotheke Milan #2,Independent Community Pharmacy,IT,Milan,Small
+PHM-2026,Milan University Clinical Pharmacy,Hospital Pharmacy,IT,Milan,Large
+PHM-2027,Boots EU Pharmacy Rome #1,Retail Chain Pharmacy,IT,Rome,Large
+PHM-2028,St. Lucas Apotheke Rome #2,Independent Community Pharmacy,IT,Rome,Small
+PHM-2029,St. Lucas Apotheke Turin #1,Independent Community Pharmacy,IT,Turin,Medium
+PHM-2030,Lloyds Pharmacy Turin #2,Retail Chain Pharmacy,IT,Turin,Large
+PHM-2031,St. Lucas Apotheke Bologna #1,Independent Community Pharmacy,IT,Bologna,Small
+PHM-2032,BENU Pharmacy Bologna #2,Retail Chain Pharmacy,IT,Bologna,Large
+PHM-2033,DocMorris Pharmacy Naples #1,Retail Chain Pharmacy,IT,Naples,Large
+PHM-2034,EuroMed Direct Online Hub - Naples,Online / E-Pharmacy,IT,Naples,Large
+PHM-2035,EuroMed Direct Online Hub - Naples,Online / E-Pharmacy,IT,Naples,Large
+PHM-2036,Madrid University Clinical Pharmacy,Hospital Pharmacy,ES,Madrid,Large
+PHM-2037,Apotek Hjärtat Pharmacy Madrid #2,Retail Chain Pharmacy,ES,Madrid,Large
+PHM-2038,DocMorris Pharmacy Madrid #3,Retail Chain Pharmacy,ES,Madrid,Large
+PHM-2039,St. Lucas Apotheke Barcelona #1,Independent Community Pharmacy,ES,Barcelona,Medium
+PHM-2040,St. Lucas Apotheke Barcelona #2,Independent Community Pharmacy,ES,Barcelona,Small
+PHM-2041,Dr.Max Pharmacy Barcelona #3,Retail Chain Pharmacy,ES,Barcelona,Large
+PHM-2042,St. Lucas Apotheke Valencia #1,Independent Community Pharmacy,ES,Valencia,Medium
+PHM-2043,Dr.Max Pharmacy Valencia #2,Retail Chain Pharmacy,ES,Valencia,Large
+PHM-2044,EuroMed Direct Online Hub - Valencia,Online / E-Pharmacy,ES,Valencia,Large
+PHM-2045,DocMorris Pharmacy Seville #1,Retail Chain Pharmacy,ES,Seville,Large
+PHM-2046,St. Lucas Apotheke Seville #2,Independent Community Pharmacy,ES,Seville,Medium
+PHM-2047,DocMorris Pharmacy Bilbao #1,Retail Chain Pharmacy,ES,Bilbao,Large
+PHM-2048,St. Lucas Apotheke Bilbao #2,Independent Community Pharmacy,ES,Bilbao,Medium
+PHM-2049,St. Lucas Apotheke Bilbao #3,Independent Community Pharmacy,ES,Bilbao,Medium
+PHM-2050,BENU Pharmacy Amsterdam #1,Retail Chain Pharmacy,NL,Amsterdam,Large
+PHM-2051,EuroMed Direct Online Hub - Amsterdam,Online / E-Pharmacy,NL,Amsterdam,Large
+PHM-2052,Amsterdam University Clinical Pharmacy,Hospital Pharmacy,NL,Amsterdam,Large
+PHM-2053,EuroMed Direct Online Hub - Rotterdam,Online / E-Pharmacy,NL,Rotterdam,Large
+PHM-2054,EuroMed Direct Online Hub - Rotterdam,Online / E-Pharmacy,NL,Rotterdam,Large
+PHM-2055,St. Lucas Apotheke Rotterdam #3,Independent Community Pharmacy,NL,Rotterdam,Small
+PHM-2056,EuroMed Direct Online Hub - Utrecht,Online / E-Pharmacy,NL,Utrecht,Large
+PHM-2057,BENU Pharmacy Utrecht #2,Retail Chain Pharmacy,NL,Utrecht,Large
+PHM-2058,Boots EU Pharmacy Eindhoven #1,Retail Chain Pharmacy,NL,Eindhoven,Large
+PHM-2059,Dr.Max Pharmacy Eindhoven #2,Retail Chain Pharmacy,NL,Eindhoven,Large
+PHM-2060,BENU Pharmacy Eindhoven #3,Retail Chain Pharmacy,NL,Eindhoven,Large
+PHM-2061,Apotek Hjärtat Pharmacy Warsaw #1,Retail Chain Pharmacy,PL,Warsaw,Large
+PHM-2062,Dr.Max Pharmacy Warsaw #2,Retail Chain Pharmacy,PL,Warsaw,Large
+PHM-2063,Krakow University Clinical Pharmacy,Hospital Pharmacy,PL,Krakow,Large
+PHM-2064,Apotek Hjärtat Pharmacy Krakow #2,Retail Chain Pharmacy,PL,Krakow,Large
+PHM-2065,Boots EU Pharmacy Wroclaw #1,Retail Chain Pharmacy,PL,Wroclaw,Large
+PHM-2066,St. Lucas Apotheke Wroclaw #2,Independent Community Pharmacy,PL,Wroclaw,Small
+PHM-2067,BENU Pharmacy Gdansk #1,Retail Chain Pharmacy,PL,Gdansk,Large
+PHM-2068,Gdansk University Clinical Pharmacy,Hospital Pharmacy,PL,Gdansk,Large
+PHM-2069,Dr.Max Pharmacy Gdansk #3,Retail Chain Pharmacy,PL,Gdansk,Large
+PHM-2070,EuroMed Direct Online Hub - Stockholm,Online / E-Pharmacy,SE,Stockholm,Large
+PHM-2071,Stockholm University Clinical Pharmacy,Hospital Pharmacy,SE,Stockholm,Large
+PHM-2072,DocMorris Pharmacy Gothenburg #1,Retail Chain Pharmacy,SE,Gothenburg,Large
+PHM-2073,Boots EU Pharmacy Gothenburg #2,Retail Chain Pharmacy,SE,Gothenburg,Large
+PHM-2074,Gothenburg University Clinical Pharmacy,Hospital Pharmacy,SE,Gothenburg,Large
+PHM-2075,Malmo University Clinical Pharmacy,Hospital Pharmacy,SE,Malmo,Large
+PHM-2076,Malmo University Clinical Pharmacy,Hospital Pharmacy,SE,Malmo,Large
+PHM-2077,Brussels University Clinical Pharmacy,Hospital Pharmacy,BE,Brussels,Large
+PHM-2078,Lloyds Pharmacy Brussels #2,Retail Chain Pharmacy,BE,Brussels,Large
+PHM-2079,BENU Pharmacy Brussels #3,Retail Chain Pharmacy,BE,Brussels,Large
+PHM-2080,Boots EU Pharmacy Antwerp #1,Retail Chain Pharmacy,BE,Antwerp,Large
+PHM-2081,Antwerp University Clinical Pharmacy,Hospital Pharmacy,BE,Antwerp,Large
+PHM-2082,St. Lucas Apotheke Ghent #1,Independent Community Pharmacy,BE,Ghent,Medium
+PHM-2083,Dr.Max Pharmacy Ghent #2,Retail Chain Pharmacy,BE,Ghent,Large
+PHM-2084,Lloyds Pharmacy Ghent #3,Retail Chain Pharmacy,BE,Ghent,Large
